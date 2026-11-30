@@ -1,0 +1,10 @@
+
+2026-11-28 10:00:01 INFO User admin logged in successfully
+2026-11-28 10:02:15 FAILED Login failed for user admin
+2026-11-28 10:03:20 FAILED Login failed for user bhumi
+2026-11-28 10:04:30 INFO User bhumi logged in successfully
+2026-11-28 10:05:10 FAILED Login failed for user admin
+2026-11-28 10:06:45 FAILED Login failed for user root
+2026-11-28 10:08:15 INFO User root logged in successfully
+2026-11-28 10:09:20 FAILED Login failed for user guest
+
