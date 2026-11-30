@@ -1,0 +1,2 @@
+# Write-a-simple-port-scanner-using-sockets-And-Write-a-log-parser-that-counts-failed-logins-
+1. Python Port Scanner A TCP port scanner using the Socket module to identify open and inaccessible ports on a target computer.  2. Python Log Parser – Failed Login Detector A Python-based log analysis tool that reads log files, detects failed login attempts, and counts them to help identify potentially suspicious login activities.
